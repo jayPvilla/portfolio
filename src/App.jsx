@@ -63,6 +63,7 @@ export default function App() {
           {PROJECTS.map(p => (
             <div className="col-md-4" key={p.title}>
               <div className="glass p-4 h-100">
+                <div className="project-icon"><i className={"bi " + p.icon} aria-hidden="true"></i></div>
                 <h3 className="h5">{p.title}</h3>
                 <p>{p.text}</p>
                 {p.tags.map(t => <span className="chip" key={t}>{t}</span>)}

@@ -90,3 +90,15 @@ li {
   border: 1px solid rgba(255, 255, 255, .3);
   box-shadow: 0 12px 40px rgba(3, 8, 30, .4);
 }
+.project-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: #9fe9df;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 16px;
+}
