@@ -19,9 +19,8 @@ export const SKILLS = [
 
 // Replace with your real projects
 export const PROJECTS = [
-  { title: "Web application project", text: "Describe the problem, what you built and the result.", tags: ["Web"], link: "" },
-  { title: "Mobile application project", text: "Describe who uses it and its main features.", tags: ["Mobile"], link: "" },
-  { title: "n8n automation project", text: "Describe the task you automated and the time it saves.", tags: ["n8n", "AI"], link: "" }
+  { title: "Track Philippines", text: "Track Philippines is a web app that provides localized weather information across the Philippines. Users can filter by region, province, city/municipality, and barangay to view current conditions (temperature, humidity, wind speed), a 5-day forecast, coordinates, and an interactive weather map.", tags: ["View"], link: "https://track-philippines-1.onrender.com/" },
+  { title: "Pokedex", text: "Pokédex is a web app for browsing and discovering Pokémon. Users can search by name, filter by type, page through results, and save their favorites in a clean, game-inspired interface.", tags: ["View"], link: "https://pokedex-by-john-paul-villanueva.onrender.com/" }
 ];
 
 export const EXPERIENCE = [
