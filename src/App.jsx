@@ -11,7 +11,9 @@ export default function App() {
   return (
     <div className="container py-3">
       <nav className="navbar navbar-expand-md glass px-3 sticky-top" data-bs-theme="dark">
-        <a className="navbar-brand fw-bold" href="#home">JPV</a>
+        <a className="navbar-brand" href="#home">
+          <img src="favicon.svg" alt="John Paul Villanueva, home" width="40" height="40" />
+        </a>
         <button className="navbar-toggler" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span className="navbar-toggler-icon"></span>
         </button>
