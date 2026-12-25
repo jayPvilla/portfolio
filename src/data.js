@@ -8,20 +8,17 @@ export const ME = {
 
 export const SKILLS = [
   { 
-    title: "Application Development", 
+    title: "Software Development", 
     text: "Building mobile and web applications.",
-    tags: ["Web apps", "Mobile apps", "UI development", "API integration"] },
+    tags: ["Web apps", "Mobile apps", "UI development", "API integration", "Node JS", "Python", "Docker", "JavaScript", "React", "Kotlin"] },
   { 
     title: "AI & Automation", 
     text: "Connecting tools and automating repetitive work with n8n.",
-    tags: ["n8n workflows", "AI integration", "Webhooks", "Process automation"] },
+    tags: ["n8n workflows", "AI integration", "Webhooks", "Process automation", "JavaScript", "Generative AI", "Google App Script"] },
   { 
     title: "IT Operations", 
     text: "Keeping systems, networks and data running.",
-    tags: ["Troubleshooting", "Networking", "Database management", "Technical support"] },
-  { 
-    title: "Computer Aided Design", text: "",
-    tags: ["Troubleshooting", "Networking", "Database management", "Technical support"] }
+    tags: ["Troubleshooting", "Networking", "Database management", "Technical support", "Cloud"] },
 ];
 
 // Replace with your real projects
