@@ -43,7 +43,7 @@ export default function App() {
       </section>
 
       <section id="skills">
-        <h2><i className="bi bi-tools section-icon" aria-hidden="true"></i>Skills</h2>
+        <h2><i className="bi bi-tools section-icon" aria-hidden="true"></i> Skills</h2>
         <div className="row g-4">
           {SKILLS.map(s => (
             <div className="col-md-4" key={s.title}>
@@ -58,7 +58,7 @@ export default function App() {
       </section>
 
       <section id="projects">
-        <h2><i className="bi bi-code-slash section-icon" aria-hidden="true"></i>Projects</h2>
+        <h2><i className="bi bi-code-slash section-icon" aria-hidden="true"></i> Projects</h2>
         <div className="row g-4">
           {PROJECTS.map(p => (
             <div className="col-md-4" key={p.title}>
@@ -73,9 +73,8 @@ export default function App() {
           ))}
         </div>
       </section>
-      {[["experience", "Work experience", EXPERIENCE], ["education", "Education", EDUCATION]].map(([id, heading, items]) => (
-        <section id={id} key={id}>
-          <h2>{heading}</h2>
+      {[["experience", "Work experience", EXPERIENCE, "bi-briefcase"], ["education", "Education", EDUCATION, "bi-mortarboard"]].map(([id, heading, items, icon]) => (        <section id={id} key={id}>
+          <h2><i className={"bi " + icon + " section-icon"} aria-hidden="true"></i>{heading}</h2>
           {items.map(i => (
             <div className="glass p-4 mb-3" key={i.title + i.dates}>
               <h3 className="h5">{i.title}</h3>
@@ -87,7 +86,7 @@ export default function App() {
       ))}
 
       <section id="certifications">
-        <h2><i className="bi bi-patch-check section-icon" aria-hidden="true"></i>Certifications</h2>
+        <h2><i className="bi bi-patch-check section-icon" aria-hidden="true"></i> Certifications</h2>
         <div className="glass p-4">
           <p className="mb-3">Verified badges and certifications are listed on Credly.</p>
           {ME.credly
