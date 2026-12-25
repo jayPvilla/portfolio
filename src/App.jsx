@@ -43,7 +43,7 @@ export default function App() {
       </section>
 
       <section id="skills">
-        <h2>Skills</h2>
+        <h2><i className="bi bi-tools section-icon" aria-hidden="true"></i>Skills</h2>
         <div className="row g-4">
           {SKILLS.map(s => (
             <div className="col-md-4" key={s.title}>
@@ -58,7 +58,7 @@ export default function App() {
       </section>
 
       <section id="projects">
-        <h2>Projects</h2>
+        <h2><i className="bi bi-code-slash section-icon" aria-hidden="true"></i>Projects</h2>
         <div className="row g-4">
           {PROJECTS.map(p => (
             <div className="col-md-4" key={p.title}>
@@ -87,7 +87,7 @@ export default function App() {
       ))}
 
       <section id="certifications">
-        <h2>Certifications</h2>
+        <h2><i className="bi bi-patch-check section-icon" aria-hidden="true"></i>Certifications</h2>
         <div className="glass p-4">
           <p className="mb-3">Verified badges and certifications are listed on Credly.</p>
           {ME.credly
